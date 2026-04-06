@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Forever ❤️</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Settings */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff5f8; /* Soft romantic blush */
+            color: #4a4a4a;
+            line-height: 1.6;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+        .hero h1 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* Letter Section */
+        .letter-section {
+            padding: 80px 20px;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+        }
+        .letter-section h2 {
+            font-family: 'Playfair Display', serif;
+            color: #d63384;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+        .emotional-text {
+            font-size: 1.2rem;
+            margin-bottom: 25px;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        /* Quiz Section */
+        .quiz-section {
+            padding: 60px 20px;
+            background-color: #ffffff;
+            text-align: center;
+            border-top: 2px dashed #f8d7da;
+            border-bottom: 2px dashed #f8d7da;
+        }
+        .quiz-section h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #d63384;
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+        .question-card {
+            background: #fff5f8;
+            padding: 30px 20px;
+            border-radius: 20px;
+            margin: 0 auto;
+            max-width: 500px;
+            box-shadow: 0 10px 25px rgba(214, 51, 132, 0.15);
+            transition: opacity 0.4s ease-in-out;
+        }
+        .question-card p {
+            font-weight: 500;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: #c2185b;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        button {
+            background-color: white;
+            border: 2px solid #d63384;
+            color: #d63384;
+            padding: 12px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: #d63384;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(214, 51, 132, 0.3);
+        }
+
+        /* Prize Reveal */
+        .prize-box {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
+            padding: 40px 20px;
+            border-radius: 30px;
+            color: #4a4a4a;
+            box-shadow: 0 15px 35px rgba(214, 51, 132, 0.2);
+            animation: popIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+        .prize-box h2 {
+            font-family: 'Dancing Script', cursive;
+            color: #c2185b !important;
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+        }
+        .confetti {
+            font-size: 2.5rem;
+            margin-top: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        /* Animations */
+        @keyframes popIn {
+            0% { opacity: 0; transform: scale(0.8); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+
+        /* Gallery Section */
+        .gallery {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .gallery h2 {
+            font-family: 'Playfair Display', serif;
+            color: #d63384;
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+            transform: rotate(-2deg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .photo-card:nth-child(even) {
+            transform: rotate(2deg);
+        }
+        .photo-card:hover {
+            transform: scale(1.05) rotate(0deg);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            z-index: 10;
+        }
+        .photo-card img {
+            width: 100%;
+            border-radius: 10px;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            padding: 50px 20px;
+            text-align: center;
+            background-color: #fff;
+        }
+        footer p {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2rem;
+            color: #d63384;
+            margin-bottom: 10px;
+        }
+        .heart {
+            font-size: 2.5rem;
+            display: inline-block;
+            animation: heartbeat 1.5s infinite;
+        }
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            15% { transform: scale(1.3); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.3); }
+            60% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>To My Favorite Person</h1>
+            <p>Every day with you is a gift I never expected, but always needed.</p>
+        </div>
+    </header>
+
+    <section class="letter-section">
+        <h2>Why I Love You</h2>
+        <p class="emotional-text">
+            I didn't know what was missing in my life until I heard your laugh for the first time. Sometimes I find myself just watching you and wondering how I got so lucky. It’s not just the big moments, but the way you look at me when you think I’m not paying attention.If I could give you one thing in life, I would give you the ability to see yourself through my eyes—only then would you realize how truly special you are.
+        </p>
+        <p class="emotional-text">
+            You are the poem I never knew how to write, and this life is the story I finally want to read. If I could give you one thing, I would give you the ability to see yourself through my eyes—only then would you realize how truly special you are.
+        </p>
+    </section>
+
+    <section class="quiz-section">
+        <h2 id="quiz-title">A Tiny Quiz for You ❤️</h2>
+        
+        <div class="question-card" id="q1">
+            <p>What is my absolute favorite thing about you?</p>
+            <div class="options">
+                <button onclick="nextQuestion('q1', 'q2')">Your gorgeous smile</button>
+                <button onclick="nextQuestion('q1', 'q2')">Your beautiful, kind heart</button>
+                <button onclick="nextQuestion('q1', 'q2')">Literally everything.</button>
+            </div>
+        </div>
+
+        <div class="question-card" id="q2" style="display:none;">
+            <p>Where is my favorite place in the whole world to be?</p>
+            <div class="options">
+                <button onclick="nextQuestion('q2', 'q3')">On a nice vacation</button>
+                <button onclick="nextQuestion('q2', 'q3')">Sleeping in bed</button>
+                <button onclick="nextQuestion('q2', 'q3')">Right next to you</button>
+            </div>
+        </div>
+
+        <div class="question-card" id="q3" style="display:none;">
+            <p>Are you ready for your final surprise?</p>
+            <div class="options">
+                <button onclick="showPrize()">Yes, I'm ready! 🥰</button>
+            </div>
+        </div>
+
+        <div id="prize-reveal" class="prize-box" style="display:none;">
+            <h2>You Won! 🏆</h2>
+            <p style="font-weight: 500; font-size: 1.2rem; margin-bottom: 15px;">Your Prize: My Whole Heart</p>
+            <p>Congratulations! You passed perfectly. But honestly, there are no wrong answers because every version of 'us' is my favorite.</p>
+            <p style="margin-top: 15px; font-style: italic; color: #c2185b;">I have a special real-life surprise waiting for you. Come find me for your hug!</p>
+            <div class="confetti">🎉 💖 ✨</div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <h2>Our Beautiful Memories</h2>
+        <div class="photo-grid">
+            <div class="photo-card"><img src="pic1.jpeg" alt="Memory 1"></div>
+            <div class="photo-card"><img src="pic2.jpeg" alt="Memory 2"></div>
+            <div class="photo-card"><img src="pic3.jpeg" alt="Memory 3"></div>
+            <div class="photo-card"><img src="pic4.jpeg" alt="Memory 4"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>I love you today, tomorrow, and always.</p>
+        <span class="heart">❤️</span>
+    </footer>
+
+    <script>
+        // Function to move from one question to the next
+        function nextQuestion(currentId, nextId) {
+            const currentCard = document.getElementById(currentId);
+            const nextCard = document.getElementById(nextId);
+            
+            // Fade out current
+            currentCard.style.opacity = '0';
+            
+            setTimeout(() => {
+                currentCard.style.display = "none";
+                nextCard.style.display = "block";
+                
+                // Trigger reflow for fade in
+                void nextCard.offsetWidth; 
+                nextCard.style.opacity = '1';
+            }, 300); // 300ms matches the transition time
+        }
+
+        // Function to reveal the final prize
+        function showPrize() {
+            document.getElementById('q3').style.display = "none";
+            document.getElementById('quiz-title').style.display = "none";
+            
+            const prizeBox = document.getElementById('prize-reveal');
+            prizeBox.style.display = "block";
+            
+            // Smoothly scroll down so she perfectly sees the prize box
+            prizeBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+
+</body>
+</html>
